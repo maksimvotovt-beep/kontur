@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="uk">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Контур — портфоліо Максима</title>
+<style>
+body{background:#f5f3ec;color:#202721;font:17px/1.5 system-ui;margin:0 auto;width:min(90%,1080px);padding:4vw 0}
+header{display:flex;justify-content:space-between;border-bottom:1px solid #999;padding-bottom:16px}
+h1{font:clamp(64px,10vw,120px)/1 Georgia;margin:40px 0 12px}
+h2{font-size:24px;margin:40px 0 14px}
+section{display:grid;grid-template-columns:2fr 1fr;gap:24px}
+video{display:block;background:#171d18;width:100%;height:min(55vw,470px);border-radius:10px}
+a{color:#15553a;padding:12px 0}
+article{border-top:1px solid #bbb;display:grid;grid-template-columns:2fr 1fr 1fr;align-items:center}
+@media(max-width:650px){
+section{grid-template-columns:1fr}
+article{grid-template-columns:1fr 1fr;padding-top:12px}
+strong{grid-column:1/-1}
+video[src="telefon.mp4"]{height:70vh}
+}
+</style>
+<header><span>Максим · Веброзробник</span><span>Портфоліо</span></header>
+<main>
+<h1>Контур</h1>
+Адаптивний сайт з інтерактивними планами та порівнянням «до» і «після».
+<h2>Відеоогляд</h2>
+<section>
+<div>Комп’ютер<video controls playsinline muted preload="metadata" src="kompyuter.mp4"></video></div>
+<div>Телефон<video controls playsinline muted preload="metadata" src="telefon.mp4"></video></div>
+</section>
+<h2>Сторінки в повному розмірі</h2>
+<article><strong>Головна</strong><a href="glavnaya-1440.jpg">Комп’ютер</a><a href="glavnaya-375.jpg">Телефон</a></article>
+<article><strong>Кейс</strong><a href="kejs-1440.jpg">Комп’ютер</a><a href="kejs-375.jpg">Телефон</a></article>
+<article><strong>Послуги</strong><a href="uslugi-1440.jpg">Комп’ютер</a><a href="uslugi-375.jpg">Телефон</a></article>
+<article><strong>Обговорити проєкт</strong><a href="obsudit-1440.jpg">Комп’ютер</a><a href="obsudit-375.jpg">Телефон</a></article>
+</main>
+</html>
